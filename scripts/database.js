@@ -13,6 +13,9 @@ const db = await mysql.createConnection({
   password: process.env.DB_PASSWORD || '',
   database: process.env.DB_NAME || 'casa_em_dia',
   charset: 'utf8mb4',
+  ...(process.env.DB_SSL_CA_BASE64 && {
+    ssl: { ca: Buffer.from(process.env.DB_SSL_CA_BASE64, 'base64'), rejectUnauthorized: true },
+  }),
   multipleStatements: true,
 })
 try {
