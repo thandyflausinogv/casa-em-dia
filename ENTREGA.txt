@@ -2,10 +2,10 @@ ALUNO: Thandessa Elina Batista Flausino
 PROJETO: Casa em Dia — Sistema de Agendamento de Serviços Residenciais
 
 URL DA APLICAÇÃO PUBLICADA:
-[PENDENTE — preencher após publicar e testar]
+https://casa-em-dia-production-52c8da7b.up.railway.app/
 
 REPOSITÓRIO GITHUB:
-[PENDENTE — preencher após publicar o repositório]
+https://github.com/thandyflausinogv/casa-em-dia
 
 VÍDEO NO YOUTUBE — NÃO LISTADO:
-[PENDENTE — preencher após gravar e publicar]
+https://youtu.be/U0AZV2sHdes
